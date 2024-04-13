@@ -1,1 +1,1 @@
-Welcome to the automatevmimages wiki!
+Welcome to the wiki!
